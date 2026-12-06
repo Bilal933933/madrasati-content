@@ -79,18 +79,6 @@
         ]
       },
       {
-        "type": "heading",
-        "attrs": {
-          "level": 2
-        },
-        "content": [
-          {
-            "type": "text",
-            "text": "أين أجزاء الرسالة؟"
-          }
-        ]
-      },
-      {
         "type": "bulletList",
         "content": [
           {

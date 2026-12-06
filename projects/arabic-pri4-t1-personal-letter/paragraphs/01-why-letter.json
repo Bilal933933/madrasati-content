@@ -33,18 +33,6 @@
         ]
       },
       {
-        "type": "heading",
-        "attrs": {
-          "level": 2
-        },
-        "content": [
-          {
-            "type": "text",
-            "text": "أمثلة على الرسائل الشخصية"
-          }
-        ]
-      },
-      {
         "type": "bulletList",
         "content": [
           {

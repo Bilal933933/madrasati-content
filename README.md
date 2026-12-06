@@ -48,6 +48,9 @@ node scripts/new.mjs --name=personal-letter --title="الرسالة الشخصي
   --book=arabic_p4_t1 --pages=37-41
 
 node scripts/scaffold.mjs <slug>
+
+node scripts/validate.mjs                      # فحص كل المشاريع
+node scripts/validate.mjs <slug>               # مشروع واحد
 ```
 
 ## العقد
