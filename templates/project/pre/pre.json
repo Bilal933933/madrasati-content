@@ -1,0 +1,17 @@
+{
+  "title": "تقييم قبلي",
+  "type": "pre",
+  "questions": [
+    {
+      "type": "true_false",
+      "content": "{{TODO: عبارة تقيس معرفة سابقة}}",
+      "correct_answer": null
+    },
+    {
+      "type": "mcq",
+      "content": "{{TODO: سؤال تشخيصي}}",
+      "options": ["{{TODO}}", "{{TODO}}", "{{TODO}}"],
+      "correct_index": null
+    }
+  ]
+}

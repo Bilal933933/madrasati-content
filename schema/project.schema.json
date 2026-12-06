@@ -1,0 +1,92 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://madrasati.local/schema/project.schema.json",
+  "title": "project.json — بطاقة مشروع درس",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["template", "slug", "title", "status", "parts", "curriculum", "source", "blocks", "review"],
+  "properties": {
+    "template": { "const": 1 },
+    "slug": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$",
+      "maxLength": 120
+    },
+    "title": { "type": "string", "minLength": 2, "maxLength": 255 },
+    "status": {
+      "enum": ["draft", "reviewed", "imported", "published"]
+    },
+    "parts": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["source", "cover", "pre", "paragraphs", "final"],
+      "properties": {
+        "source": { "enum": ["pending", "draft", "approved"] },
+        "cover": { "enum": ["pending", "draft", "approved"] },
+        "pre": { "enum": ["pending", "draft", "approved"] },
+        "paragraphs": { "enum": ["pending", "draft", "approved"] },
+        "final": { "enum": ["pending", "draft", "approved"] }
+      }
+    },
+    "curriculum": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["stage", "grade", "semester", "subject", "unit", "order"],
+      "properties": {
+        "stage": { "enum": ["primary", "prep", "secondary"] },
+        "grade": { "type": "string", "pattern": "^grade-[1-6]$" },
+        "semester": { "enum": ["semester-1", "semester-2"] },
+        "subject": { "type": "string", "pattern": "^[a-z]+(?:-[a-z]+)*$" },
+        "unit": { "type": ["integer", "null"], "minimum": 1 },
+        "order": { "type": ["integer", "null"], "minimum": 1 }
+      }
+    },
+    "source": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["book", "pages", "pack"],
+      "properties": {
+        "book": { "type": "string", "minLength": 1 },
+        "pages": {
+          "type": "array",
+          "items": { "type": "integer", "minimum": 1 },
+          "uniqueItems": true
+        },
+        "pack": { "type": ["string", "null"] }
+      }
+    },
+    "blocks": {
+      "type": "array",
+      "minItems": 2,
+      "maxItems": 30,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["kind", "part"],
+        "properties": {
+          "kind": {
+            "enum": ["pre_assessment", "paragraph", "formative_assessment", "lesson_video", "final_assessment"]
+          },
+          "part": {
+            "type": "string",
+            "pattern": "^(pre|paragraphs|final)/[a-z0-9]+(?:-[a-z0-9]+)*\\.json$"
+          },
+          "after": {
+            "type": "string",
+            "pattern": "^paragraphs/[a-z0-9]+(?:-[a-z0-9]+)*\\.json$"
+          }
+        }
+      }
+    },
+    "review": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["by", "at", "decision"],
+      "properties": {
+        "by": { "type": ["string", "null"] },
+        "at": { "type": ["string", "null"] },
+        "decision": { "enum": [null, "pass", "changes"] }
+      }
+    }
+  }
+}

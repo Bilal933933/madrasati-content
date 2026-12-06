@@ -1,0 +1,31 @@
+{
+  "template": 1,
+  "slug": "{{slug}}",
+  "title": "{{title}}",
+  "status": "draft",
+  "parts": {
+    "source": "pending",
+    "cover": "pending",
+    "pre": "pending",
+    "paragraphs": "pending",
+    "final": "pending"
+  },
+  "curriculum": {
+    "stage": "{{stage}}",
+    "grade": "{{grade}}",
+    "semester": "{{semester}}",
+    "subject": "{{subject}}",
+    "unit": null,
+    "order": null
+  },
+  "source": {
+    "book": "{{book}}",
+    "pages": [],
+    "pack": null
+  },
+  "blocks": [
+    { "kind": "pre_assessment", "part": "pre/pre.json" },
+    { "kind": "final_assessment", "part": "final/final.json" }
+  ],
+  "review": { "by": null, "at": null, "decision": null }
+}

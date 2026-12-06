@@ -1,0 +1,28 @@
+{
+  "title": "تقويم ختامي",
+  "type": "final",
+  "questions": [
+    {
+      "type": "mcq",
+      "content": "{{TODO: سؤال}}",
+      "options": ["{{TODO}}", "{{TODO}}", "{{TODO}}"],
+      "correct_index": null
+    },
+    {
+      "type": "true_false",
+      "content": "{{TODO: عبارة}}",
+      "correct_answer": null
+    },
+    {
+      "type": "mcq",
+      "content": "{{TODO: سؤال}}",
+      "options": ["{{TODO}}", "{{TODO}}", "{{TODO}}"],
+      "correct_index": null
+    },
+    {
+      "type": "true_false",
+      "content": "{{TODO: عبارة}}",
+      "correct_answer": null
+    }
+  ]
+}

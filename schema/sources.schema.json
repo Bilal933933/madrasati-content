@@ -1,0 +1,33 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://madrasati.local/schema/sources.schema.json",
+  "title": "source/sources.json — سجل مصدر الدرس",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["book", "book_title", "pages", "pack_path", "distribution", "quotes", "retrieved_at"],
+  "properties": {
+    "book": { "type": "string", "minLength": 1 },
+    "book_title": { "type": "string", "minLength": 2 },
+    "pages": {
+      "type": "array",
+      "items": { "type": "integer", "minimum": 1 },
+      "uniqueItems": true
+    },
+    "pack_path": { "type": ["string", "null"] },
+    "distribution": { "type": ["string", "null"] },
+    "quotes": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["text", "page"],
+        "properties": {
+          "text": { "type": "string", "minLength": 1 },
+          "page": { "type": "integer", "minimum": 1 },
+          "note": { "type": "string" }
+        }
+      }
+    },
+    "retrieved_at": { "type": ["string", "null"] }
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "title": "الموضوع: الأفكار التي نريد توصيلها",
+  "image": null,
+  "video": null,
+  "content": {
+    "type": "doc",
+    "content": [
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "الموضوع هو الأفكار التي نريد توصيلها إلى المرسل إليه. نختار فكرتين أو ثلاثًا تناسب الشخص والمناسبة، ونرتّبها ترتيبًا واضحًا، ونربط بينها بأدوات مثل: ثم، لذلك، وأيضًا. والفكرة المناسبة هي التي تهمّ المرسل إليه، لا التي تهمّنا وحدنا. فإذا كتبنا إلى أبلة فضيلة، اخترنا: ماذا قدّمت للأطفال، وما تعلّمناه منها، ثم شكرها."
+          }
+        ]
+      },
+      {
+        "type": "orderedList",
+        "content": [
+          {
+            "type": "listItem",
+            "content": [
+              {
+                "type": "paragraph",
+                "content": [
+                  { "type": "text", "text": "اختر الفكرة: ماذا أريد أن أقول؟" }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "listItem",
+            "content": [
+              {
+                "type": "paragraph",
+                "content": [
+                  { "type": "text", "text": "رتّب الأفكار: ما الأهمّ أولًا؟" }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "listItem",
+            "content": [
+              {
+                "type": "paragraph",
+                "content": [
+                  { "type": "text", "text": "اربط بينها: ثم، لذلك، وأيضًا." }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "listItem",
+            "content": [
+              {
+                "type": "paragraph",
+                "content": [
+                  { "type": "text", "text": "راجع: هل بقيت في الموضوع؟" }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "blockquote",
+        "content": [
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "تذكّر: الفكرة الواحدة تُكتب في جملة واضحة، ولا نخرج عن موضوع الرسالة."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "title": "تحقق فهم — {{title}}",
+  "type": "formative",
+  "questions": [
+    {
+      "type": "mcq",
+      "content": "{{TODO: سؤال على الفقرة السابقة}}",
+      "options": ["{{TODO}}", "{{TODO}}", "{{TODO}}"],
+      "correct_index": null
+    }
+  ]
+}

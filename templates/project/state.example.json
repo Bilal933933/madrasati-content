@@ -1,0 +1,17 @@
+{
+  "lesson_id": null,
+  "course_id": null,
+  "stages": {
+    "cover": null,
+    "pre": null,
+    "paragraphs": null,
+    "final": null,
+    "verify": null
+  },
+  "refs": {
+    "pre": null,
+    "final": null,
+    "lesson_video": null,
+    "paragraphs": []
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://madrasati.local/schema/cover.schema.json",
+  "title": "cover/cover.json — غلاف الدرس في المنصة",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["summary", "objectives", "image", "video", "icon", "color"],
+  "properties": {
+    "summary": { "type": "string", "minLength": 10, "maxLength": 250 },
+    "objectives": {
+      "type": "array",
+      "minItems": 3,
+      "maxItems": 5,
+      "items": { "type": "string", "minLength": 8, "maxLength": 500 }
+    },
+    "image": {
+      "type": ["string", "null"],
+      "pattern": "^(media/[a-z0-9]+(?:-[a-z0-9]+)*\\.(webp|png|jpe?g|gif)|null)$"
+    },
+    "video": {
+      "type": ["string", "null"],
+      "pattern": "^(https://(www\\.)?(youtube\\.com/watch\\?v=|youtu\\.be/)[A-Za-z0-9_-]{6,}|null)$"
+    },
+    "icon": { "type": ["string", "null"], "maxLength": 100 },
+    "color": {
+      "type": ["string", "null"],
+      "pattern": "^(#[0-9a-fA-F]{3}|#[0-9a-fA-F]{6}|null)$"
+    }
+  }
+}

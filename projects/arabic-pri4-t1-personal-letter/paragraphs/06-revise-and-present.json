@@ -1,0 +1,123 @@
+{
+  "title": "أراجع رسالتي وأعرضها",
+  "image": null,
+  "video": null,
+  "content": {
+    "type": "doc",
+    "content": [
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "بعد الكتابة لا نسلّم الرسالة فورًا؛ نراجعها أولًا ببطاقة التقييم الذاتي، ثم نعرضها على زملائنا."
+          }
+        ]
+      },
+      {
+        "type": "orderedList",
+        "content": [
+          {
+            "type": "listItem",
+            "content": [
+              {
+                "type": "paragraph",
+                "content": [
+                  { "type": "text", "text": "أتأكد أني بدأت باسم المرسل إليه وتحية مناسبة." }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "listItem",
+            "content": [
+              {
+                "type": "paragraph",
+                "content": [
+                  { "type": "text", "text": "أراجع ترتيب الأفكار، وأدوات الربط، وسلامة اللغة والإملاء." }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "listItem",
+            "content": [
+              {
+                "type": "paragraph",
+                "content": [
+                  { "type": "text", "text": "أتحقق من علامات الترقيم، ومن الخاتمة: تمنيات وتوقيع وتاريخ." }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "listItem",
+            "content": [
+              {
+                "type": "paragraph",
+                "content": [
+                  { "type": "text", "text": "أقرأ الرسالة مع معلمي، وأصحّح ما يلزم، ثم أتدرّب على قراءتها." }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "bulletList",
+        "content": [
+          {
+            "type": "listItem",
+            "content": [
+              {
+                "type": "paragraph",
+                "content": [{ "type": "text", "text": "أكون مشجّعًا لزميلي." }]
+              }
+            ]
+          },
+          {
+            "type": "listItem",
+            "content": [
+              {
+                "type": "paragraph",
+                "content": [{ "type": "text", "text": "أقدّر جهده في التحضير." }]
+              }
+            ]
+          },
+          {
+            "type": "listItem",
+            "content": [
+              {
+                "type": "paragraph",
+                "content": [{ "type": "text", "text": "أقول رأيي بأسلوب لطيف ومهذب." }]
+              }
+            ]
+          },
+          {
+            "type": "listItem",
+            "content": [
+              {
+                "type": "paragraph",
+                "content": [{ "type": "text", "text": "أضيف نصيحة مفيدة لتحسين العرض." }]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "blockquote",
+        "content": [
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "تذكّر: اكتب رسالتك في حدود ٧٠ إلى ١٠٠ كلمة، ولا تنسَ التوقيع والتاريخ."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

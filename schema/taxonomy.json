@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "updated": "2026-12-06",
+  "note": "المصدر الوحيد لمفاتيح المنصة. القيم مطابقة لقاعدة albayan-backend: stages.key و grades.key و semesters.key و subjects.name.",
+  "stages": [
+    { "key": "primary", "code": "pri", "name": "المرحلة الابتدائية", "grades": ["grade-1", "grade-2", "grade-3", "grade-4", "grade-5", "grade-6"] },
+    { "key": "prep", "code": "prep", "name": "المرحلة الإعدادية", "grades": ["grade-1", "grade-2", "grade-3"] },
+    { "key": "secondary", "code": "sec", "name": "المرحلة الثانوية", "grades": ["grade-1", "grade-2", "grade-3"] }
+  ],
+  "semesters": [
+    { "key": "semester-1", "code": "t1", "name": "الفصل الدراسي الأول" },
+    { "key": "semester-2", "code": "t2", "name": "الفصل الدراسي الثاني" }
+  ],
+  "subjects": [
+    { "key": "arabic", "name": "اللغة العربية" },
+    { "key": "english", "name": "اللغة الإنجليزية" },
+    { "key": "french", "name": "اللغة الفرنسية" },
+    { "key": "math", "name": "الرياضيات" },
+    { "key": "science", "name": "العلوم" },
+    { "key": "social-studies", "name": "الدراسات الاجتماعية" },
+    { "key": "religion", "name": "التربية الدينية" },
+    { "key": "ict", "name": "الحاسب الآلي" },
+    { "key": "vocational", "name": "المهارات المهنية" },
+    { "key": "biology", "name": "الأحياء" },
+    { "key": "chemistry", "name": "الكيمياء" },
+    { "key": "physics", "name": "الفيزياء" },
+    { "key": "history", "name": "التاريخ" },
+    { "key": "geography", "name": "الجغرافيا" },
+    { "key": "philosophy", "name": "الفلسفة والمنطق" }
+  ]
+}

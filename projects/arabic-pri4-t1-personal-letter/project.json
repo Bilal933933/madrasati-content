@@ -1,0 +1,91 @@
+{
+  "template": 1,
+  "slug": "arabic-pri4-t1-personal-letter",
+  "title": "الرسالة الشخصية",
+  "status": "draft",
+  "parts": {
+    "source": "approved",
+    "cover": "approved",
+    "pre": "approved",
+    "paragraphs": "draft",
+    "final": "draft"
+  },
+  "curriculum": {
+    "stage": "primary",
+    "grade": "grade-4",
+    "semester": "semester-1",
+    "subject": "arabic",
+    "unit": 1,
+    "order": null
+  },
+  "source": {
+    "book": "arabic_p4_t1",
+    "pages": [
+      37,
+      38,
+      39,
+      40,
+      41
+    ],
+    "pack": "تحضير_الدروس/الصف-الرابع-الابتدائي/اللغة-العربية-ت1/الوحدة-الأولى/الرسالة-الشخصية/01_تحضير.md"
+  },
+  "blocks": [
+    {
+      "kind": "pre_assessment",
+      "part": "pre/pre.json"
+    },
+    {
+      "kind": "paragraph",
+      "part": "paragraphs/01-why-letter.json"
+    },
+    {
+      "kind": "formative_assessment",
+      "part": "paragraphs/formative-01-why-letter.json",
+      "after": "paragraphs/01-why-letter.json"
+    },
+    {
+      "kind": "paragraph",
+      "part": "paragraphs/02-opening.json"
+    },
+    {
+      "kind": "formative_assessment",
+      "part": "paragraphs/formative-02-opening.json",
+      "after": "paragraphs/02-opening.json"
+    },
+    {
+      "kind": "paragraph",
+      "part": "paragraphs/03-body.json"
+    },
+    {
+      "kind": "formative_assessment",
+      "part": "paragraphs/formative-03-body.json",
+      "after": "paragraphs/03-body.json"
+    },
+    {
+      "kind": "paragraph",
+      "part": "paragraphs/04-closing.json"
+    },
+    {
+      "kind": "paragraph",
+      "part": "paragraphs/05-model.json"
+    },
+    {
+      "kind": "paragraph",
+      "part": "paragraphs/06-revise-and-present.json"
+    },
+    {
+      "kind": "formative_assessment",
+      "part": "paragraphs/formative-06-revise-and-present.json",
+      "after": "paragraphs/06-revise-and-present.json"
+    },
+    {
+      "kind": "final_assessment",
+      "part": "final/final.json"
+    }
+  ],
+  "review": {
+    "by": null,
+    "at": null,
+    "decision": null
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "scaffolded": true,
+  "note": "خطة أجزاء الدرس. عدد الفقرات يتبع حاجة الدرس في المصدر، لا عددًا ثابتًا. حدود كل فقرة وما يُستبعد منها في source/brief.md → «تقسيم الفقرات وحدودها».",
+  "paragraphs": [
+    {
+      "key": "why-letter",
+      "title": "لماذا نكتب رسالة شخصية؟",
+      "pages": [37, 39],
+      "formative": false
+    },
+    {
+      "key": "opening",
+      "title": "المقدمة: المرسل إليه والتحية والهدف",
+      "pages": [37],
+      "formative": true
+    },
+    {
+      "key": "body",
+      "title": "الموضوع: الأفكار التي نريد توصيلها",
+      "pages": [37, 38],
+      "formative": true
+    },
+    {
+      "key": "closing",
+      "title": "الخاتمة: التمنيات والتوقيع والتاريخ",
+      "pages": [37],
+      "formative": false
+    },
+    {
+      "key": "model",
+      "title": "نموذج رسالة شخصية",
+      "pages": [38, 41],
+      "formative": false
+    },
+    {
+      "key": "revise-and-present",
+      "title": "أراجع رسالتي وأعرضها",
+      "pages": [38, 39, 41],
+      "formative": true
+    }
+  ]
+}

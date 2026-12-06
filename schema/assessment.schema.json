@@ -1,0 +1,51 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://madrasati.local/schema/assessment.schema.json",
+  "title": "assessments|pre|final — تقييم درس",
+  "note": "حدود عدد الأسئلة حسب النوع (قبلي/ختامي 3–8، تكويني 1–4) تُفحص في validate.mjs.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["title", "type", "questions"],
+  "properties": {
+    "title": { "type": "string", "minLength": 3, "maxLength": 200 },
+    "type": { "enum": ["pre", "formative", "final"] },
+    "questions": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 8,
+      "items": {
+        "oneOf": [
+          {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["type", "content", "options", "correct_index"],
+            "properties": {
+              "type": { "const": "mcq" },
+              "content": { "type": "string", "minLength": 5, "maxLength": 1000 },
+              "options": {
+                "type": "array",
+                "minItems": 3,
+                "maxItems": 4,
+                "items": { "type": "string", "minLength": 1, "maxLength": 300 },
+                "uniqueItems": true
+              },
+              "correct_index": { "type": "integer", "minimum": 0, "maximum": 3 },
+              "explanation": { "type": "string", "maxLength": 1000 }
+            }
+          },
+          {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["type", "content", "correct_answer"],
+            "properties": {
+              "type": { "const": "true_false" },
+              "content": { "type": "string", "minLength": 5, "maxLength": 1000 },
+              "correct_answer": { "type": "boolean" },
+              "explanation": { "type": "string", "maxLength": 1000 }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

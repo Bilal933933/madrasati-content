@@ -1,0 +1,20 @@
+# مخرجات المعاينة والاستيراد
+preview/
+dist/
+*.tmp
+
+# حالة المشاريع على المنصة (معرّفات بيئية)
+projects/*/state.json
+
+# أدوات
+node_modules/
+
+# نظام
+.DS_Store
+Thumbs.db
+*.log
+
+# بيئة
+.env
+.env.*
+!.env.example

@@ -1,0 +1,28 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://madrasati.local/schema/paragraph.schema.json",
+  "title": "paragraphs/*.json — فقرة درس",
+  "note": "البنية الداخلية لمستند TipTap تُفحص في validate.mjs (القائمة البيضاء والعقد والعلامات)، لا هنا.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["title", "image", "video", "content"],
+  "properties": {
+    "title": { "type": "string", "minLength": 3, "maxLength": 200 },
+    "image": {
+      "type": ["string", "null"],
+      "pattern": "^(media/[a-z0-9]+(?:-[a-z0-9]+)*\\.(webp|png|jpe?g|gif)|null)$"
+    },
+    "video": {
+      "type": ["string", "null"],
+      "pattern": "^(https://(www\\.)?(youtube\\.com/watch\\?v=|youtu\\.be/)[A-Za-z0-9_-]{6,}|null)$"
+    },
+    "content": {
+      "type": "object",
+      "required": ["type", "content"],
+      "properties": {
+        "type": { "const": "doc" },
+        "content": { "type": "array", "minItems": 1 }
+      }
+    }
+  }
+}
