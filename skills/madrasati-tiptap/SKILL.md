@@ -111,11 +111,23 @@ description: "نمط كتابة مستند TipTap كما يظهر في درس ا
 
 `hardBreak` واحد = سطر جديد، و`hardBreak` مكرر = فراغ بين المقاطع. لا تكتب سطرين داخل `text` واحد.
 
-### 6. قسم بعنوان
+### 6. قسم بعنوان (لمحورين في فقرة واحدة)
 
 ```json
-{ "type": "heading", "attrs": { "level": 2 }, "content": [{ "type": "text", "text": "عناصر الرسالة" }] }
+{ "type": "doc", "content": [
+  { "type": "paragraph", "content": [{ "type": "text", "text": "نراجع الرسالة ثم نعرضها." }] },
+  { "type": "heading", "attrs": { "level": 2 }, "content": [{ "type": "text", "text": "أراجع رسالتي" }] },
+  { "type": "orderedList", "content": [
+    { "type": "listItem", "content": [{ "type": "paragraph", "content": [{ "type": "text", "text": "أتحقق من الخاتمة." }] }] }
+  ] },
+  { "type": "heading", "attrs": { "level": 2 }, "content": [{ "type": "text", "text": "أعرض رسالتي" }] },
+  { "type": "bulletList", "content": [
+    { "type": "listItem", "content": [{ "type": "paragraph", "content": [{ "type": "text", "text": "أكون مشجّعًا لزميلي." }] }] }
+  ] }
+] }
 ```
+
+العنوان الوحيد قبل قائمة واحدة ممنوع؛ يُستخدم فقط للفصل بين محورين.
 
 ## الإبراز
 
@@ -141,7 +153,6 @@ description: "نمط كتابة مستند TipTap كما يظهر في درس ا
     { "type": "text", "text": "بالمقدمة", "marks": [{ "type": "bold" }] },
     { "type": "text", "text": "، وفيها ثلاثة أشياء بالترتيب." }
   ] },
-  { "type": "heading", "attrs": { "level": 2 }, "content": [{ "type": "text", "text": "عناصر المقدمة" }] },
   { "type": "orderedList", "content": [
     { "type": "listItem", "content": [{ "type": "paragraph", "content": [
       { "type": "text", "text": "المرسل إليه:", "marks": [{ "type": "bold" }] },
