@@ -10,7 +10,16 @@
         "content": [
           {
             "type": "text",
-            "text": "اقرأ هذه الرسالة القصيرة، ولاحظ أجزاءها الثلاثة:"
+            "text": "اقرأ هذه الرسالة القصيرة، ولاحظ "
+          },
+          {
+            "type": "text",
+            "text": "أجزاءها الثلاثة:",
+            "marks": [
+              {
+                "type": "bold"
+              }
+            ]
           }
         ]
       },
@@ -64,6 +73,92 @@
               {
                 "type": "text",
                 "text": "٢٠ / ٩ / ٢٠٢٦"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "attrs": {
+          "level": 2
+        },
+        "content": [
+          {
+            "type": "text",
+            "text": "أين أجزاء الرسالة؟"
+          }
+        ]
+      },
+      {
+        "type": "bulletList",
+        "content": [
+          {
+            "type": "listItem",
+            "content": [
+              {
+                "type": "paragraph",
+                "content": [
+                  {
+                    "type": "text",
+                    "text": "المقدمة:",
+                    "marks": [
+                      {
+                        "type": "bold"
+                      }
+                    ]
+                  },
+                  {
+                    "type": "text",
+                    "text": " المرسل إليه، ثم التحية، ثم جملة الهدف."
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "listItem",
+            "content": [
+              {
+                "type": "paragraph",
+                "content": [
+                  {
+                    "type": "text",
+                    "text": "الموضوع:",
+                    "marks": [
+                      {
+                        "type": "bold"
+                      }
+                    ]
+                  },
+                  {
+                    "type": "text",
+                    "text": " الأفكار التي قالها الكاتب لصديقه."
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "listItem",
+            "content": [
+              {
+                "type": "paragraph",
+                "content": [
+                  {
+                    "type": "text",
+                    "text": "الخاتمة:",
+                    "marks": [
+                      {
+                        "type": "bold"
+                      }
+                    ]
+                  },
+                  {
+                    "type": "text",
+                    "text": " التمنيات، ثم التوقيع، ثم التاريخ."
+                  }
+                ]
               }
             ]
           }
